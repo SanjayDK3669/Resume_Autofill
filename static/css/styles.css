@@ -1,0 +1,2 @@
+/* not required because index.html is single-file, but provided if you want to split */
+body { margin: 0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
